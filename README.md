@@ -1,8 +1,10 @@
 # Web Scraping em Python
 
-Examples of static and dynamic web scraping in Python using:
-- Requests + BeautifulSoup
-- Playwright (JavaScript-rendered pages)
-- Data export to CSV, Excel and JSON
+Este repositório contém exemplos práticos de web scraping em Python, abordando:
 
-Developed in Google Colab for study and portfolio purposes.
+- Scraping de sites estáticos com Requests e BeautifulSoup
+- Scraping de sites dinâmicos (JavaScript) com Playwright
+- Organização dos dados com Pandas
+- Exportação dos dados em CSV, Excel e JSON
+
+O projeto foi desenvolvido em Google Colab com foco em aprendizado prático e portfólio.
